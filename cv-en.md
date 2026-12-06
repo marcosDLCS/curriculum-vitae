@@ -1,6 +1,6 @@
 # Marcos de la Calle
 
-Senior Software Engineer | Backend & Distributed Systems | Solution Architecture | Tech Lead
+Senior Software Developer | Backend & Distributed Systems | Solution Architecture | Tech Lead
 
 Location: Valladolid, Castilla y León, Spain
 Email: [Email]
@@ -11,7 +11,7 @@ Website: https://mdlcs.dev
 
 ## Professional Summary
 
-Senior Software Engineer and Tech Lead with 12+ years of experience designing, building, and scaling distributed backend systems in the Java Virtual Machine (JVM) ecosystem, primarily using Java (17, 21, 25), Kotlin, Spring Framework, Spring Boot, and Spring Cloud, alongside Python and modern Artificial Intelligence (AI)-assisted and agentic engineering workflows. Proven track record in Solution Architecture, Clean Architecture, Domain-Driven Design (DDD), event-driven and reactive microservices, cloud-native delivery across Amazon Web Services (AWS), Microsoft Azure, Kubernetes, and Red Hat OpenShift, production observability, and Continuous Integration / Continuous Delivery (CI/CD) automation. Committed to software craftsmanship, Developer Experience (DevEx), technical documentation, and multi-sector product delivery across automotive and connected mobility, e-commerce marketplaces, banking, aeronautics, logistics, and retail, complemented by active technical writing and information technology (IT) mentoring.
+Senior Software Developer and Tech Lead with 12+ years of experience designing, building, and scaling distributed backend systems in the Java Virtual Machine (JVM) ecosystem, primarily using Java (17, 21, 25), Kotlin, Spring Framework, Spring Boot, and Spring Cloud, alongside Python and modern Artificial Intelligence (AI)-assisted and agentic engineering workflows. Proven track record in Solution Architecture, Clean Architecture, Domain-Driven Design (DDD), event-driven and reactive microservices, cloud-native delivery across Amazon Web Services (AWS), Microsoft Azure, Kubernetes, and Red Hat OpenShift, production observability, and Continuous Integration / Continuous Delivery (CI/CD) automation. Committed to software craftsmanship, Developer Experience (DevEx), technical documentation, and multi-sector product delivery across automotive and connected mobility, e-commerce marketplaces, banking, aeronautics, logistics, and retail, complemented by active technical writing and information technology (IT) mentoring.
 
 ## Core Competencies & Technical Skills
 

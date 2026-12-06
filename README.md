@@ -50,7 +50,7 @@ Both [`cv-en.md`](cv-en.md) and [`cv-es.md`](cv-es.md) are structured for clean 
 To generate a role-specific deliverable (1–2 pages) from a master file:
 
 1. **Select Language:** Start from [`cv-en.md`](cv-en.md) or [`cv-es.md`](cv-es.md).
-2. **Filter & Prioritize:** Keep the most relevant experiences, achievements, and GitHub projects aligned with the target role (e.g., Senior Backend Engineer, Solution Architect, Tech Lead, Platform / DevEx).
+2. **Filter & Prioritize:** Keep the most relevant experiences, achievements, and GitHub projects aligned with the target role (e.g., Senior Backend Developer, Solution Architect, Tech Lead, Platform / DevEx).
 3. **Align Terminology:** Mirror key terms from the job description naturally using truthful experience already documented in the master file.
 4. **Add Private Contact Details Locally:** Replace `[Email]` / `[Phone]` (or `[Correo electrónico]` / `[Teléfono]`) before exporting.
 5. **Export:** Render the tailored Markdown to a clean single-column PDF or DOCX for submission.

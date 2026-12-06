@@ -1,6 +1,6 @@
 # Marcos de la Calle
 
-Ingeniero de Software Senior | Backend y Sistemas Distribuidos | Arquitectura de Soluciones | Tech Lead
+Desarrollador de Software Senior | Backend y Sistemas Distribuidos | Arquitectura de Soluciones | Tech Lead
 
 Ubicación: Valladolid, Castilla y León, España
 Correo electrónico: [Correo electrónico]
@@ -11,7 +11,7 @@ Web / Blog: https://mdlcs.dev
 
 ## Resumen Profesional
 
-Ingeniero de Software Senior y Tech Lead con más de 12 años de experiencia diseñando, desarrollando y escalando sistemas backend distribuidos en el ecosistema de la Máquina Virtual de Java (JVM), principalmente con Java (17, 21, 25), Kotlin, Spring Framework, Spring Boot y Spring Cloud, además de Python y flujos modernos de ingeniería asistida por Inteligencia Artificial (IA) y sistemas agénticos. Sólida trayectoria en Arquitectura de Soluciones (Solution Architecture), Arquitectura Limpia (Clean Architecture), Domain-Driven Design (DDD), microservicios orientados a eventos y reactivos, entrega cloud-native sobre Amazon Web Services (AWS), Microsoft Azure, Kubernetes y Red Hat OpenShift, observabilidad en producción y automatización de Integración y Entrega Continua (CI/CD). Orientado a la excelencia técnica (Software Craftsmanship), la experiencia de desarrollo o Developer Experience (DevEx), la documentación técnica y la entrega de soluciones de producto en sectores como automoción y movilidad conectada, comercio electrónico, banca, aeronáutica, logística y retail, labor complementada con divulgación técnica y mentoría voluntaria en tecnologías de la información (IT).
+Desarrollador de Software Senior y Tech Lead con más de 12 años de experiencia diseñando, desarrollando y escalando sistemas backend distribuidos en el ecosistema de la Máquina Virtual de Java (JVM), principalmente con Java (17, 21, 25), Kotlin, Spring Framework, Spring Boot y Spring Cloud, además de Python y flujos modernos de ingeniería asistida por Inteligencia Artificial (IA) y sistemas agénticos. Sólida trayectoria en Arquitectura de Soluciones (Solution Architecture), Arquitectura Limpia (Clean Architecture), Domain-Driven Design (DDD), microservicios orientados a eventos y reactivos, entrega cloud-native sobre Amazon Web Services (AWS), Microsoft Azure, Kubernetes y Red Hat OpenShift, observabilidad en producción y automatización de Integración y Entrega Continua (CI/CD). Orientado a la excelencia técnica (Software Craftsmanship), la experiencia de desarrollo o Developer Experience (DevEx), la documentación técnica y la entrega de soluciones de producto en sectores como automoción y movilidad conectada, comercio electrónico, banca, aeronáutica, logística y retail, labor complementada con divulgación técnica y mentoría voluntaria en tecnologías de la información (IT).
 
 ## Competencias Clave y Habilidades Técnicas
 
